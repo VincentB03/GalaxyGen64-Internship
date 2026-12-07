@@ -33,7 +33,7 @@ kernel). The pipeline has three stages:
   background-subtracted stamp with its noise and mask, interpolate the PSF at the
   source position, and collect the records into a Hugging Face
   [`datasets.Dataset`](https://huggingface.co/docs/datasets).
-- **Output** — save the dataset locally and/or push it to the Hugging Face Hub.
+- **Output** — save the dataset locally and/or push it to the Hugging Face Hub, online examples : (https://huggingface.co/VincentB03)
 
 ### 2. Model training — [Train-AE](https://github.com/VincentB03/Train-AE)
 
