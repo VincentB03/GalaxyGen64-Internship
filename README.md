@@ -11,7 +11,7 @@ train a deep generative model on an HPC cluster, and check how faithfully the
 generated galaxies reproduce the morphology of real ones.
 
 The full write-up is available here:
-[`Internship_report_final.pdf`](./Full_report.pdf).
+[`Full_Report.pdf`](./Full_report.pdf).
 
 ## Project repositories
 
